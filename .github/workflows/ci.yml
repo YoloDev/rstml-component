@@ -43,7 +43,7 @@ jobs:
 
       - name: Configure Kache
         if: github.repository == 'YoloDev/rstml-component'
-        uses: kunobi-ninja/kache-action@061011817fd04b0e460f79d6bb3c115b1fc8f029 # v1
+        uses: kunobi-ninja/kache-action@66f8e9fa2c4dc1d4e3e1b2018a2cd8161ae41288 # v1
         with:
           s3-bucket: ${{ vars.KACHE_BUCKET }}
           s3-region: auto
